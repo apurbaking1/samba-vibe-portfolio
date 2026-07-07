@@ -1,0 +1,52 @@
+import {
+  Award,
+  BarChart3,
+  FileText,
+  Globe,
+  Handshake,
+  Hash,
+  Heart,
+  Link2,
+  Mail,
+  MessageCircle,
+  Mic,
+  Rocket,
+  Send,
+  Sparkles,
+  Star,
+  Target,
+  TrendingUp,
+  Trophy,
+  Users,
+  X,
+  Zap,
+  type LucideIcon,
+} from "lucide-react";
+
+const iconMap: Record<string, LucideIcon> = {
+  Award,
+  BarChart3,
+  FileText,
+  Globe,
+  Handshake,
+  Hash,
+  Heart,
+  Link2,
+  Mail,
+  MessageCircle,
+  Mic,
+  Rocket,
+  Send,
+  Sparkles,
+  Star,
+  Target,
+  TrendingUp,
+  Trophy,
+  Twitter: X,
+  Users,
+  Zap,
+};
+
+export function getIcon(name: string): LucideIcon {
+  return iconMap[name] ?? Sparkles;
+}
